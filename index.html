@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rainfall-Runoff DSS</title>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="manifest" href="manifest.webmanifest">
+
 <meta name="theme-color" content="#2563EB">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Runoff DSS">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
@@ -694,13 +694,6 @@ $('csv').addEventListener('click',()=>{if(!lastSeries||!lastSeries.length)return
   a.href=url;a.download=(lastArea||'daily').replace(/[^\w]+/g,'_')+'_daily.csv';a.click();URL.revokeObjectURL(url);});
 
 initMap();loadStates();
-</script>
-<script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', function(){
-    navigator.serviceWorker.register('sw.js').catch(function(){});
-  });
-}
 </script>
 </body>
 </html>
